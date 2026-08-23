@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://seomagicianph08-prog.github.io/all-in-solutions-new-77998/sitemap.xml
